@@ -4,6 +4,8 @@
 
 就目前所知，知网下载到的后缀为 `caj` 的文件内部结构其实分为两类：CAJ 格式和 HN 格式。目前本项目初步支持 CAJ 格式文件的转换，HN 格式仅支持基本文件信息和大纲信息的读取，但在文件内容结构的分析上也取得了一些微小的进展。关于本项目的使用请查阅 [README](https://github.com/JeziL/caj2pdf)。
 
+See also [Go Rewrite](https://github.com/rwv/caj2pdf-go).
+
 ## 目录
 
 - [CAJ 和 HN](CAJ-%E5%92%8C-HN)
